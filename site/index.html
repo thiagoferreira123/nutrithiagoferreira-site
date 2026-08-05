@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Nutricionista em Campo Grande, MS — Thiago Ferreira</title>
+<meta name="description" content="Nutricionista em Campo Grande, MS. Acompanhamento com meta definida e medida: emagrecimento, ganho de massa muscular, diabetes, dislipidemia e nutrição esportiva. Presencial na Chácara Cachoeira e on-line.">
+<link rel="canonical" href="https://nutrithiagoferreira.com.br/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Thiago Ferreira">
+<meta name="theme-color" content="#FBFAF8">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nutricionista Thiago Ferreira">
+<meta property="og:url" content="https://nutrithiagoferreira.com.br/">
+<meta property="og:title" content="Nutricionista em Campo Grande, MS — Thiago Ferreira">
+<meta property="og:description" content="Acompanhamento nutricional com meta definida e medida a cada retorno. Presencial na Chácara Cachoeira e on-line.">
+<meta property="og:image" content="https://nutrithiagoferreira.com.br/img/og-thiago-ferreira-nutricionista.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thiago Ferreira, nutricionista em Campo Grande, MS">
+<meta property="og:locale" content="pt_BR">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nutricionista em Campo Grande, MS — Thiago Ferreira">
+<meta name="twitter:description" content="Acompanhamento nutricional com meta definida e medida a cada retorno.">
+<meta name="twitter:image" content="https://nutrithiagoferreira.com.br/img/og-thiago-ferreira-nutricionista.jpg">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<link rel="preload" href="/fonts/source-serif-4-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+/* ============================================================
+   FONTES — servidas do próprio domínio, subconjunto latino
+   ============================================================ */
+@font-face{
+  font-family:"Bricolage Grotesque"; src:url(/fonts/bricolage-grotesque-700.woff2) format("woff2");
+  font-weight:700; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:"DM Mono"; src:url(/fonts/dm-mono-400.woff2) format("woff2");
+  font-weight:400; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:"DM Mono"; src:url(/fonts/dm-mono-500.woff2) format("woff2");
+  font-weight:500; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:"Source Serif 4"; src:url(/fonts/source-serif-4-400.woff2) format("woff2");
+  font-weight:400; font-style:normal; font-display:swap;
+}
+
+/* ============================================================
+   TOKENS — paleta neutra: grafite, pedra e papel
+   Nenhuma cor saturada. O contraste faz o trabalho.
+   ============================================================ */
+:root{
+  --tinta:    #22211E;   /* grafite quente, quase preto */
+  --tinta-60: #6B6862;   /* texto de apoio */
+  --papel:    #FBFAF8;   /* branco quebrado neutro */
+  --pedra:    #F0EEE9;   /* cinza-areia claro, para blocos */
+  --pedra-md: #D7D3CA;   /* neutro médio, para detalhes */
+  --linha:    rgba(34,33,30,.16);
+
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --texto:   "Source Serif 4", Georgia, serif;
+  --mono:    "DM Mono", ui-monospace, monospace;
+
+  --gut: clamp(20px, 5vw, 60px);
+  --maxw: 1120px;
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+
+body{
+  margin:0;
+  background:var(--papel);
+  color:var(--tinta);
+  font-family:var(--texto);
+  font-size:clamp(16px,.55vw + 15px,17.5px);
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+
+img,svg{ display:block; max-width:100%; }
+a{ color:inherit; }
+
+:focus-visible{ outline:2px solid var(--tinta); outline-offset:3px; }
+
+.wrap{ max-width:var(--maxw); margin-inline:auto; padding-inline:var(--gut); }
+
+.pular{
+  position:absolute; left:-9999px; top:0; z-index:99;
+  background:var(--tinta); color:var(--papel);
+  padding:12px 18px; font-family:var(--mono); font-size:13px;
+}
+.pular:focus{ left:0; }
+
+h1,h2,h3{
+  font-family:var(--display);
+  font-weight:700; line-height:1.05; letter-spacing:-.022em;
+  margin:0; text-wrap:balance;
+}
+
+.rotulo{
+  font-family:var(--mono); font-size:12px;
+  letter-spacing:.14em; text-transform:uppercase;
+  color:var(--tinta-60); margin:0;
+  display:flex; align-items:center; gap:10px;
+}
+.rotulo::before{ content:""; width:16px; height:1px; background:var(--tinta); flex:none; }
+
+/* ============================================================
+   FITA MÉTRICA — divisor
+   ============================================================ */
+.fita{
+  height:30px; overflow:hidden;
+  border-top:1px solid var(--linha); border-bottom:1px solid var(--linha);
+}
+.fita > i{
+  display:block; height:100%;
+  background-image:
+    repeating-linear-gradient(to right, var(--tinta) 0 1px, transparent 1px 13px),
+    repeating-linear-gradient(to right, var(--tinta) 0 1px, transparent 1px 91px);
+  background-size:100% 7px, 100% 16px;
+  background-position:left bottom, left bottom;
+  background-repeat:repeat-x;
+  opacity:.32;
+}
+
+/* ============================================================
+   CABEÇALHO
+   ============================================================ */
+.topo{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:20px; padding-block:20px; flex-wrap:wrap;
+}
+.logo{ display:flex; align-items:center; gap:12px; text-decoration:none; }
+.logo img{ height:44px; width:auto; }
+.logo .marca{ display:block; }
+.logo .nome{
+  font-family:var(--display); font-weight:700; font-size:16px;
+  letter-spacing:-.01em; line-height:1.1;
+}
+.logo .funcao{
+  font-family:var(--mono); font-size:11px;
+  letter-spacing:.12em; text-transform:uppercase; color:var(--tinta-60);
+}
+
+.menu{ display:flex; gap:clamp(14px,2.2vw,26px); font-family:var(--mono); font-size:13px; }
+.menu a{ text-decoration:none; color:var(--tinta-60); padding-bottom:2px; border-bottom:1px solid transparent; transition:.18s; }
+.menu a:hover{ color:var(--tinta); border-bottom-color:var(--tinta); }
+
+/* ============================================================
+   BOTÕES E TELEFONE
+   ============================================================ */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  font-family:var(--mono); font-size:14px;
+  text-decoration:none; padding:14px 22px;
+  border:1px solid var(--tinta);
+  transition:background .18s, color .18s, transform .18s;
+}
+.btn svg{ width:18px; height:18px; fill:currentColor; flex:none; }
+.btn--cheio{ background:var(--tinta); color:var(--papel); }
+.btn--cheio:hover{ background:#000; }
+.btn--vazio:hover{ background:var(--tinta); color:var(--papel); }
+.btn:active{ transform:translateY(1px); }
+
+.tel{
+  display:inline-flex; align-items:center; gap:9px;
+  font-family:var(--mono); font-size:15px; text-decoration:none;
+}
+.tel svg{ width:19px; height:19px; fill:var(--tinta); flex:none; }
+.tel span{ border-bottom:1px solid var(--linha); padding-bottom:1px; }
+.tel:hover span{ border-bottom-color:var(--tinta); }
+
+.flutuante{
+  position:fixed; right:18px; bottom:18px; z-index:50;
+  width:54px; height:54px; border-radius:50%;
+  background:var(--tinta); display:grid; place-items:center;
+  box-shadow:0 6px 20px rgba(34,33,30,.26);
+  transition:transform .18s, background .18s;
+}
+.flutuante svg{ width:27px; height:27px; fill:var(--papel); }
+.flutuante:hover{ transform:translateY(-2px); background:#000; }
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{ padding-block:clamp(36px,6vw,68px) clamp(40px,6vw,72px); }
+.hero-grid{
+  display:grid; grid-template-columns:1.12fr .88fr;
+  gap:clamp(30px,4.5vw,60px); align-items:center;
+}
+.hero h1{
+  margin-top:20px;
+  font-size:clamp(36px,5.4vw,64px);
+  letter-spacing:-.035em;
+}
+.hero .assinatura{
+  display:block; margin-top:20px;
+  font-family:var(--mono); font-size:14px; color:var(--tinta-60);
+}
+.hero .resumo{
+  margin:22px 0 0; max-width:48ch;
+  font-size:clamp(17px,.5vw + 16px,19px); color:var(--tinta-60);
+}
+.acoes{ display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-top:30px; }
+
+.selo{
+  margin-top:28px; padding-top:18px; border-top:1px solid var(--linha);
+  font-family:var(--mono); font-size:12.5px;
+  letter-spacing:.05em; color:var(--tinta-60);
+}
+
+/* Retrato */
+.retrato{ margin:0 0 0 auto; max-width:360px; width:100%; }
+.retrato .moldura{
+  position:relative; aspect-ratio:1/1; overflow:hidden;
+  background:var(--pedra); border:1px solid var(--linha);
+}
+.retrato img{
+  width:100%; height:100%;
+  object-fit:cover; object-position:50% 42%;
+  position:relative; z-index:2;
+}
+.retrato figcaption{
+  margin-top:12px; padding-left:12px; border-left:1px solid var(--pedra-md);
+  font-family:var(--mono); font-size:11.5px;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--tinta-60);
+}
+
+/* ============================================================
+   SEÇÕES
+   ============================================================ */
+.bloco{ padding-block:clamp(50px,7vw,88px); }
+.cabecalho{ max-width:58ch; margin-bottom:clamp(28px,3.6vw,44px); }
+.cabecalho h2{ font-size:clamp(28px,3.8vw,44px); margin-top:14px; }
+.cabecalho p{ margin:14px 0 0; color:var(--tinta-60); max-width:50ch; }
+
+/* ---- Objetivos ---- */
+.objetivos{
+  display:grid; grid-template-columns:repeat(3,1fr);
+  gap:1px; background:var(--linha); border:1px solid var(--linha);
+}
+.obj{ background:var(--papel); padding:28px 24px 30px; display:flex; flex-direction:column; }
+.obj h3{ font-size:clamp(19px,1.2vw + 14px,23px); margin-bottom:10px; }
+.obj p{ margin:0; font-size:16px; color:var(--tinta-60); }
+.obj .medida{
+  margin-top:auto; padding-top:20px; border-top:1px solid var(--linha);
+  font-family:var(--mono); font-size:11.5px; line-height:1.7;
+  letter-spacing:.03em; color:var(--tinta-60);
+}
+.obj .medida b{
+  display:block; color:var(--tinta); font-weight:500;
+  text-transform:uppercase; letter-spacing:.12em; font-size:10.5px; margin-bottom:5px;
+}
+
+/* ---- Etapas ---- */
+.etapas{
+  background:var(--pedra);
+  border-top:1px solid var(--linha); border-bottom:1px solid var(--linha);
+}
+.trilha{
+  display:grid; grid-template-columns:repeat(4,1fr);
+  gap:clamp(20px,2.4vw,34px); counter-reset:passo;
+}
+.passo{ counter-increment:passo; padding-top:18px; border-top:1px solid var(--tinta); }
+.passo::before{
+  content:counter(passo,decimal-leading-zero);
+  display:block; font-family:var(--mono); font-size:12.5px;
+  color:var(--tinta-60); margin-bottom:12px;
+}
+.passo h3{ font-size:19px; margin-bottom:9px; }
+.passo p{ margin:0; font-size:15.5px; color:var(--tinta-60); }
+.passo .prazo{
+  display:block; margin-top:11px;
+  font-family:var(--mono); font-size:11.5px;
+  letter-spacing:.08em; text-transform:uppercase; color:var(--tinta-60);
+}
+
+/* ---- Perguntas ---- */
+.perguntas{ display:grid; grid-template-columns:repeat(2,1fr); gap:1px 0; column-gap:clamp(26px,3.6vw,56px); }
+.pergunta{ padding:22px 0; border-top:1px solid var(--linha); }
+.pergunta h3{ font-size:17.5px; margin-bottom:8px; letter-spacing:-.012em; }
+.pergunta p{ margin:0; font-size:16px; color:var(--tinta-60); max-width:46ch; }
+
+/* ---- Contato ---- */
+.contato{ background:var(--tinta); color:var(--papel); }
+.contato .rotulo{ color:rgba(251,250,248,.6); }
+.contato .rotulo::before{ background:rgba(251,250,248,.6); }
+.contato h2{ color:var(--papel); }
+.contato .cabecalho p{ color:rgba(251,250,248,.7); }
+.contato .tel{ color:var(--papel); }
+.contato .tel svg{ fill:var(--papel); }
+.contato .tel span{ border-bottom-color:rgba(251,250,248,.45); }
+.contato .tel:hover span{ border-bottom-color:var(--papel); }
+
+.contato-grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(26px,3.6vw,56px); align-items:start; }
+.dados{ list-style:none; margin:0; padding:0; }
+.dados li{ padding:18px 0; border-top:1px solid rgba(251,250,248,.2); }
+.dados li:last-child{ border-bottom:1px solid rgba(251,250,248,.2); }
+.dados .rot{
+  font-family:var(--mono); font-size:11px; letter-spacing:.14em;
+  text-transform:uppercase; color:rgba(251,250,248,.55); margin:0 0 7px;
+}
+.dados .val{ margin:0; font-size:17px; line-height:1.5; font-style:normal; }
+.dados .val a{ text-decoration:none; border-bottom:1px solid rgba(251,250,248,.4); }
+.dados .val a:hover{ border-bottom-color:var(--papel); }
+
+.painel{ border:1px solid rgba(251,250,248,.24); padding:30px 28px; }
+.painel h3{ color:var(--papel); font-size:clamp(22px,2vw,29px); margin-bottom:12px; }
+.painel p{ margin:0 0 24px; color:rgba(251,250,248,.7); font-size:16px; }
+.painel .btn--cheio{ background:var(--papel); border-color:var(--papel); color:var(--tinta); }
+.painel .btn--cheio:hover{ background:var(--pedra-md); border-color:var(--pedra-md); }
+
+/* ---- Rodapé ---- */
+.rodape{
+  background:var(--tinta); color:rgba(251,250,248,.55);
+  padding-block:30px 40px;
+  font-family:var(--mono); font-size:11.5px; line-height:1.85;
+}
+.rodape .aviso{ max-width:64ch; margin:0 0 24px; }
+.rodape .fecho{
+  display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;
+  border-top:1px solid rgba(251,250,248,.18); padding-top:24px;
+}
+.rodape a{ color:rgba(251,250,248,.8); }
+
+/* ============================================================
+   MOVIMENTO
+   ============================================================ */
+.sobe{ opacity:0; transform:translateY(14px); }
+.sobe.ok{ opacity:1; transform:none; transition:opacity .6s ease, transform .6s cubic-bezier(.2,.7,.3,1); }
+@media (prefers-reduced-motion:reduce){
+  html{ scroll-behavior:auto; }
+  .sobe,.sobe.ok{ opacity:1; transform:none; transition:none; }
+  .btn,.flutuante{ transition:none; }
+}
+
+/* ============================================================
+   RESPONSIVO
+   ============================================================ */
+@media (max-width:980px){
+  .objetivos{ grid-template-columns:repeat(2,1fr); }
+  .trilha{ grid-template-columns:repeat(2,1fr); row-gap:30px; }
+}
+@media (max-width:800px){
+  .hero-grid{ grid-template-columns:1fr; }
+  .retrato{ max-width:400px; }
+  .contato-grid{ grid-template-columns:1fr; }
+  .perguntas{ grid-template-columns:1fr; }
+  .menu{ display:none; }
+}
+@media (max-width:580px){
+  .objetivos{ grid-template-columns:1fr; }
+  .trilha{ grid-template-columns:1fr; }
+  .btn{ width:100%; }
+  .acoes .tel{ width:100%; justify-content:center; }
+}
+</style>
+</head>
+
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<!-- Ícone do WhatsApp, reaproveitado na página inteira -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="zap" viewBox="0 0 24 24">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.26-8.24zm-2.6 4.03c-.16-.36-.32-.36-.5-.37h-.42c-.15 0-.4.06-.6.28-.21.22-.79.77-.79 1.88 0 1.1.81 2.17.92 2.32.11.15 1.57 2.4 3.8 3.36.53.23.94.37 1.27.47.53.17 1.02.15 1.4.09.43-.06 1.32-.54 1.5-1.06.19-.52.19-.96.13-1.06-.05-.09-.2-.15-.42-.26-.22-.11-1.32-.65-1.53-.73-.2-.07-.35-.11-.5.11-.15.23-.57.73-.7.88-.13.15-.26.17-.48.06-.22-.11-.94-.35-1.79-1.1-.66-.59-1.11-1.32-1.24-1.54-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.08-.15.04-.28-.02-.39-.06-.11-.5-1.21-.68-1.65z"/>
+  </symbol>
+</svg>
+
+<header class="wrap topo">
+  <a class="logo" href="#inicio" aria-label="Thiago Ferreira, nutricionista — início">
+    <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+      <rect x=".5" y=".5" width="43" height="43" fill="none" stroke="#22211E"/>
+      <text x="22" y="27.5" text-anchor="middle"
+            font-family="Bricolage Grotesque, sans-serif" font-size="17" font-weight="700"
+            letter-spacing="-.5" fill="#22211E">TF</text>
+      <rect x="8" y="34" width="28" height="1" fill="#22211E" opacity=".45"/>
+    </svg>
+    <span class="marca">
+      <span class="nome">Thiago Ferreira</span>
+      <span class="funcao">Nutricionista</span>
+    </span>
+  </a>
+
+  <nav class="menu" aria-label="Seções">
+    <a href="#objetivos">Objetivos</a>
+    <a href="#etapas">Como funciona</a>
+    <a href="#perguntas">Perguntas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<div class="fita" aria-hidden="true"><i></i></div>
+
+<main id="conteudo">
+
+  <!-- ===================== INÍCIO ===================== -->
+  <section class="hero wrap" id="inicio">
+    <div class="hero-grid">
+      <div>
+        <p class="rotulo sobe">Acompanhamento nutricional · Campo Grande, MS</p>
+
+        <h1 class="sobe">Acompanhamento nutricional com meta definida e medida.</h1>
+
+        <span class="assinatura sobe">Nutricionista Thiago Ferreira · Nutrição clínica e esportiva</span>
+
+        <p class="resumo sobe">
+          Emagrecimento, ganho de massa muscular, tratamento nutricional de
+          patologias como diabetes e dislipidemia, e educação alimentar. Cada
+          objetivo tem um número que diz se o plano está funcionando — e ele é
+          conferido a cada retorno.
+        </p>
+
+        <div class="acoes sobe">
+          <a class="btn btn--cheio" href="https://wa.me/5567991374895?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#zap"></use></svg>
+            Agendar no WhatsApp
+          </a>
+          <a class="tel" href="https://wa.me/5567991374895" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#zap"></use></svg>
+            <span>(67) 99137-4895</span>
+          </a>
+        </div>
+
+        <p class="selo sobe">Presencial na Chácara Cachoeira e on-line · 4,8 de 5 no Google, em 98 avaliações</p>
+      </div>
+
+      <figure class="retrato sobe">
+        <div class="moldura">
+          <picture>
+            <source srcset="/img/foto-thiago.webp" type="image/webp">
+            <img src="/img/foto-thiago.jpg"
+                 alt="Thiago Ferreira, nutricionista em Campo Grande"
+                 width="350" height="350" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+        <figcaption>Thiago Ferreira · Nutricionista</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="fita" aria-hidden="true"><i></i></div>
+
+  <!-- ===================== OBJETIVOS ===================== -->
+  <section class="bloco wrap" id="objetivos">
+    <div class="cabecalho">
+      <p class="rotulo">Objetivos do acompanhamento</p>
+      <h2 class="sobe">O que muda de um caso para o outro é o que se mede.</h2>
+      <p class="sobe">
+        O plano alimentar é o meio. O objetivo é o que aparece na balança, na
+        fita métrica e no exame — por isso cada acompanhamento começa com uma
+        meta escrita.
+      </p>
+    </div>
+
+    <div class="objetivos">
+      <article class="obj sobe">
+        <h3>Emagrecimento</h3>
+        <p>Déficit calculado sobre o seu gasto real. Perder gordura mantendo massa magra, sem passar o dia com fome.</p>
+        <p class="medida"><b>Acompanhado por</b>Peso · % de gordura · circunferências · adesão</p>
+      </article>
+
+      <article class="obj sobe">
+        <h3>Ganho de massa muscular</h3>
+        <p>Proteína distribuída ao longo do dia e carboidrato posicionado em volta do treino, com superávit ajustado a cada retorno.</p>
+        <p class="medida"><b>Acompanhado por</b>Massa magra · força no treino · dobras cutâneas</p>
+      </article>
+
+      <article class="obj sobe">
+        <h3>Diabetes e resistência à insulina</h3>
+        <p>Contagem de carboidrato, escolha de fontes e horários alinhados à medicação. Conduta feita junto com o seu médico.</p>
+        <p class="medida"><b>Acompanhado por</b>Glicemia de jejum · HbA1c · glicemia pós-refeição</p>
+      </article>
+
+      <article class="obj sobe">
+        <h3>Dislipidemia</h3>
+        <p>Ajuste de gordura saturada, fibra solúvel e ômega-3 dentro do que você já come, revisado a cada exame novo.</p>
+        <p class="medida"><b>Acompanhado por</b>LDL · HDL · triglicérides · cintura</p>
+      </article>
+
+      <article class="obj sobe">
+        <h3>Nutrição esportiva</h3>
+        <p>Alimentação ajustada ao volume de treino, com suplementação indicada apenas onde a comida não dá conta.</p>
+        <p class="medida"><b>Acompanhado por</b>Composição corporal · desempenho · recuperação</p>
+      </article>
+
+      <article class="obj sobe">
+        <h3>Educação alimentar</h3>
+        <p>Ler rótulo, montar prato, resolver o jantar de quinta e o churrasco de sábado — para você decidir sozinho quando o plano acabar.</p>
+        <p class="medida"><b>Acompanhado por</b>Autonomia nas escolhas · manutenção do resultado</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== ETAPAS ===================== -->
+  <section class="bloco etapas" id="etapas">
+    <div class="wrap">
+      <div class="cabecalho">
+        <p class="rotulo">Como funciona</p>
+        <h2 class="sobe">Quatro etapas, nesta ordem.</h2>
+      </div>
+
+      <div class="trilha">
+        <article class="passo sobe">
+          <h3>Avaliação</h3>
+          <p>Histórico, composição corporal, circunferências e leitura dos seus exames. A meta é definida aqui, com você.</p>
+          <span class="prazo">Cerca de 50 minutos</span>
+        </article>
+
+        <article class="passo sobe">
+          <h3>Plano alimentar</h3>
+          <p>Entregue no aplicativo, com opções de substituição por refeição e quantidades em medidas caseiras.</p>
+          <span class="prazo">Até 3 dias depois</span>
+        </article>
+
+        <article class="passo sobe">
+          <h3>Suporte</h3>
+          <p>Viagem, festa, semana atípica, exame novo. As dúvidas entre as consultas são respondidas pelo chat do aplicativo.</p>
+          <span class="prazo">Durante o acompanhamento</span>
+        </article>
+
+        <article class="passo sobe">
+          <h3>Retorno</h3>
+          <p>Medidas refeitas e comparadas às anteriores. O plano é ajustado ao que funcionou, sem recomeçar do zero.</p>
+          <span class="prazo">A cada 30 dias</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PERGUNTAS ===================== -->
+  <section class="bloco wrap" id="perguntas">
+    <div class="cabecalho">
+      <p class="rotulo">Perguntas frequentes</p>
+      <h2 class="sobe">O que costumam perguntar antes de marcar.</h2>
+    </div>
+
+    <div class="perguntas">
+      <article class="pergunta sobe">
+        <h3>Quanto tempo dura a primeira consulta?</h3>
+        <p>Cerca de 50 minutos. Nela entram histórico, composição corporal, circunferências e a leitura dos seus exames — e a meta é definida ali, com você.</p>
+      </article>
+
+      <article class="pergunta sobe">
+        <h3>Em quanto tempo recebo o plano alimentar?</h3>
+        <p>Em até 3 dias depois da consulta. Ele é entregue no aplicativo, com opções de substituição por refeição e quantidades em medidas caseiras.</p>
+      </article>
+
+      <article class="pergunta sobe">
+        <h3>Atende on-line, fora de Campo Grande?</h3>
+        <p>Sim. Para quem está em outra cidade, a consulta é feita por vídeo, com o mesmo acompanhamento e os mesmos retornos.</p>
+      </article>
+
+      <article class="pergunta sobe">
+        <h3>De quanto em quanto tempo é o retorno?</h3>
+        <p>A cada 30 dias. As medidas são refeitas e comparadas às anteriores, e o plano é ajustado ao que funcionou — sem recomeçar do zero.</p>
+      </article>
+
+      <article class="pergunta sobe">
+        <h3>Preciso levar exames na primeira consulta?</h3>
+        <p>Se tiver exames recentes, leve. Mandando uma mensagem antes com o seu objetivo, dá para dizer quais valem a pena levar.</p>
+      </article>
+
+      <article class="pergunta sobe">
+        <h3>E as dúvidas entre uma consulta e outra?</h3>
+        <p>Viagem, festa, semana atípica ou exame novo: as dúvidas do intervalo são respondidas pelo chat do aplicativo, durante todo o acompanhamento.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section class="bloco contato" id="contato">
+    <div class="wrap">
+      <div class="cabecalho">
+        <p class="rotulo">Consultório</p>
+        <h2 class="sobe">Chácara Cachoeira, Campo Grande.</h2>
+        <p class="sobe">Atendimento com horário marcado. Para quem está fora da cidade, a consulta pode ser feita por vídeo.</p>
+      </div>
+
+      <div class="contato-grid">
+        <ul class="dados">
+          <li>
+            <p class="rot">WhatsApp</p>
+            <p class="val">
+              <a class="tel" href="https://wa.me/5567991374895" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#zap"></use></svg>
+                <span>(67) 99137-4895</span>
+              </a>
+            </p>
+          </li>
+          <li>
+            <p class="rot">Endereço</p>
+            <address class="val">
+              R. Dr. Eduardo Machado Metello, 95<br>
+              Chácara Cachoeira · Campo Grande — MS · 79040-830<br>
+              <a href="https://maps.google.com/?cid=9178570730564209162" target="_blank" rel="noopener">Abrir no Google Maps</a>
+            </address>
+          </li>
+          <li>
+            <p class="rot">Horários</p>
+            <p class="val">Segunda a sexta, das 8h às 18h<br>Sábado, das 8h às 12h</p>
+          </li>
+          <li>
+            <p class="rot">Atendimento</p>
+            <p class="val">Presencial e on-line · Particular</p>
+          </li>
+        </ul>
+
+        <div class="painel">
+          <h3>Conte o seu objetivo antes de marcar.</h3>
+          <p>
+            Uma mensagem dizendo o que você quer resolver e o que já tentou ajuda
+            a saber se faz sentido começar agora — e quais exames vale levar na
+            primeira consulta.
+          </p>
+          <a class="btn btn--cheio" href="https://wa.me/5567991374895?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site.%20Meu%20objetivo%20%C3%A9%3A%20" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#zap"></use></svg>
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p class="aviso">
+      Os resultados dependem da adesão ao plano e variam de pessoa para pessoa.
+      O acompanhamento nutricional não substitui consulta, diagnóstico ou
+      tratamento médico.
+    </p>
+    <div class="fecho">
+      <span>Thiago Ferreira · Nutricionista · Campo Grande — MS</span>
+      <span><a href="https://wa.me/5567991374895" target="_blank" rel="noopener">(67) 99137-4895</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/5567991374895" target="_blank" rel="noopener" aria-label="Falar no WhatsApp: 67 99137-4895">
+  <svg aria-hidden="true"><use href="#zap"></use></svg>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://nutrithiagoferreira.com.br/#site",
+      "url": "https://nutrithiagoferreira.com.br/",
+      "name": "Nutricionista Thiago Ferreira",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://nutrithiagoferreira.com.br/#consultorio" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nutrithiagoferreira.com.br/#pagina",
+      "url": "https://nutrithiagoferreira.com.br/",
+      "name": "Nutricionista em Campo Grande, MS — Thiago Ferreira",
+      "description": "Acompanhamento nutricional com meta definida e medida a cada retorno, em Campo Grande, MS, e on-line.",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://nutrithiagoferreira.com.br/#site" },
+      "about": { "@id": "https://nutrithiagoferreira.com.br/#consultorio" },
+      "primaryImageOfPage": "https://nutrithiagoferreira.com.br/img/og-thiago-ferreira-nutricionista.jpg"
+    },
+    {
+      "@type": "MedicalBusiness",
+      "@id": "https://nutrithiagoferreira.com.br/#consultorio",
+      "name": "Nutricionista Thiago Ferreira",
+      "url": "https://nutrithiagoferreira.com.br/",
+      "image": "https://nutrithiagoferreira.com.br/img/og-thiago-ferreira-nutricionista.jpg",
+      "logo": "https://nutrithiagoferreira.com.br/apple-touch-icon.png",
+      "description": "Acompanhamento nutricional com meta definida e medida a cada retorno: emagrecimento, ganho de massa muscular, diabetes, dislipidemia, nutrição esportiva e educação alimentar.",
+      "telephone": "+5567991374895",
+      "medicalSpecialty": "https://schema.org/DietNutrition",
+      "currenciesAccepted": "BRL",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "R. Dr. Eduardo Machado Metello, 95",
+        "addressLocality": "Campo Grande",
+        "addressRegion": "MS",
+        "postalCode": "79040-830",
+        "addressCountry": "BR"
+      },
+      "hasMap": "https://maps.google.com/?cid=9178570730564209162",
+      "sameAs": ["https://maps.google.com/?cid=9178570730564209162"],
+      "areaServed": [
+        { "@type": "City", "name": "Campo Grande" },
+        { "@type": "State", "name": "Mato Grosso do Sul" },
+        { "@type": "Country", "name": "Brasil" }
+      ],
+      "availableLanguage": "pt-BR",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "08:00",
+          "closes": "12:00"
+        }
+      ],
+      "founder": { "@id": "https://nutrithiagoferreira.com.br/#thiago" },
+      "employee": { "@id": "https://nutrithiagoferreira.com.br/#thiago" },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Acompanhamento nutricional",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emagrecimento", "description": "Déficit calculado sobre o gasto real, para perder gordura mantendo massa magra." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ganho de massa muscular", "description": "Proteína distribuída ao longo do dia e carboidrato posicionado em volta do treino." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nutrição para diabetes e resistência à insulina", "description": "Contagem de carboidrato e horários alinhados à medicação, em conduta conjunta com o médico." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nutrição para dislipidemia", "description": "Ajuste de gordura saturada, fibra solúvel e ômega-3, revisado a cada exame novo." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nutrição esportiva", "description": "Alimentação ajustada ao volume de treino, com suplementação apenas onde a comida não dá conta." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Educação alimentar", "description": "Leitura de rótulo, montagem de prato e autonomia nas escolhas do dia a dia." } }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://nutrithiagoferreira.com.br/#thiago",
+      "name": "Thiago Ferreira",
+      "jobTitle": "Nutricionista",
+      "image": "https://nutrithiagoferreira.com.br/img/foto-thiago.jpg",
+      "url": "https://nutrithiagoferreira.com.br/",
+      "telephone": "+5567991374895",
+      "knowsAbout": ["Nutrição clínica", "Nutrição esportiva", "Emagrecimento", "Hipertrofia", "Diabetes", "Dislipidemia", "Educação alimentar"],
+      "worksFor": { "@id": "https://nutrithiagoferreira.com.br/#consultorio" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nutrithiagoferreira.com.br/#perguntas",
+      "isPartOf": { "@id": "https://nutrithiagoferreira.com.br/#pagina" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto tempo dura a primeira consulta?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Cerca de 50 minutos. Nela entram histórico, composição corporal, circunferências e a leitura dos seus exames — e a meta é definida ali, com você." }
+        },
+        {
+          "@type": "Question",
+          "name": "Em quanto tempo recebo o plano alimentar?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Em até 3 dias depois da consulta. Ele é entregue no aplicativo, com opções de substituição por refeição e quantidades em medidas caseiras." }
+        },
+        {
+          "@type": "Question",
+          "name": "Atende on-line, fora de Campo Grande?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim. Para quem está em outra cidade, a consulta é feita por vídeo, com o mesmo acompanhamento e os mesmos retornos." }
+        },
+        {
+          "@type": "Question",
+          "name": "De quanto em quanto tempo é o retorno?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A cada 30 dias. As medidas são refeitas e comparadas às anteriores, e o plano é ajustado ao que funcionou — sem recomeçar do zero." }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso levar exames na primeira consulta?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Se tiver exames recentes, leve. Mandando uma mensagem antes com o seu objetivo, dá para dizer quais valem a pena levar." }
+        },
+        {
+          "@type": "Question",
+          "name": "E as dúvidas entre uma consulta e outra?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Viagem, festa, semana atípica ou exame novo: as dúvidas do intervalo são respondidas pelo chat do aplicativo, durante todo o acompanhamento." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var itens = document.querySelectorAll('.sobe');
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)){
+    itens.forEach(function(el){ el.classList.add('ok'); });
+    return;
+  }
+  var obs = new IntersectionObserver(function(ents){
+    ents.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('ok'); obs.unobserve(e.target); }
+    });
+  }, { rootMargin:'0px 0px -8% 0px', threshold:.08 });
+  itens.forEach(function(el){ obs.observe(el); });
+})();
+</script>
+</body>
+</html>
