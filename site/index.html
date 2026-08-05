@@ -36,6 +36,16 @@
 <link rel="preload" href="/fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin>
 
+<!-- Google tag (gtag.js) — Google Ads. Depois dos preloads: o script é async
+     e não disputa banda com as fontes que definem a maior pintura da tela. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18231922649"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'AW-18231922649');
+</script>
+
 <style>
 /* ============================================================
    FONTES — servidas do próprio domínio, subconjunto latino
@@ -798,6 +808,32 @@ h1,h2,h3{
     });
   }, { rootMargin:'0px 0px -8% 0px', threshold:.08 });
   itens.forEach(function(el){ obs.observe(el); });
+})();
+</script>
+
+<script>
+/* Conversão "Compra" do Google Ads.
+   O site não tem checkout, então o contato pelo WhatsApp é o evento de
+   conversão. Os links abrem em outra aba: a página não é descarregada e o
+   gtag tem tempo de enviar o beacon.
+   Uma conversão por visita — o mesmo lead clicando no botão do topo, no do
+   contato e no flutuante continua sendo um lead só. */
+(function(){
+  var enviada = false;
+
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function(link){
+    link.addEventListener('click', function(){
+      if(enviada || typeof gtag !== 'function'){ return; }
+      enviada = true;
+
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18231922649/6_cpCPrBsL0cENmf1PVD',
+        'value': 1.0,
+        'currency': 'BRL',
+        'transaction_id': ''
+      });
+    });
+  });
 })();
 </script>
 </body>
