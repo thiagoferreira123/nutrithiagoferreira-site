@@ -1,4 +1,5 @@
-FROM nginx:1.27-alpine
+# NGINX fixado em 1.31.9 (digest) — corrige CVE-2026-123007 (HTTP/2), CVE-2026-123634 (resolver) e demais avisos de 2026-11 (nginx.org/en/security_advisories.html). Rebuild = atualizar tag+digest.
+FROM nginx:1.31.9-alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7
 
 # Só arquivos estáticos: nenhum runtime, nenhuma dependência de build.
 RUN mkdir -p /etc/nginx/snippets
